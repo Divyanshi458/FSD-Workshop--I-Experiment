@@ -1,0 +1,19 @@
+services:
+  app:
+    build: .
+    container_name: student-api
+    ports:
+      - "3000:3000"
+    environment:
+      MONGO_URI: mongodb://mongo:27017/studentDB
+    depends_on:
+      - mongo
+
+  mongo:
+    image: mongo:7
+    container_name: student-mongodb
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:
