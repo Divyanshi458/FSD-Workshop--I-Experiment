@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#17233b;background:#f3f6fb;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;min-width:320px}.page{max-width:1100px;margin:auto;padding:36px 22px 24px}
+.hero{background:linear-gradient(120deg,#172e58,#2866a8);color:white;padding:38px 42px;border-radius:22px;margin-bottom:24px;box-shadow:0 14px 35px #17345b22}
+.hero h1{font:800 clamp(28px,5vw,42px) 'Manrope',sans-serif;margin:8px 0}.hero p:last-child{color:#d9e8fb;margin:8px 0 0}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.8px;color:#6b83a6;margin:0 0 7px}.hero .eyebrow{color:#b9d8fa}
+.panel{background:white;border:1px solid #e4eaf2;border-radius:18px;padding:26px;margin-bottom:22px;box-shadow:0 8px 24px #1c35510a}
+.section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
+h2{font:700 22px 'Manrope',sans-serif;margin:0}.count{background:#eaf2fc;color:#24558e;padding:8px 13px;border-radius:30px;font-size:13px;font-weight:700}
+.student-form{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+label{display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:700;color:#52627a}
+input{width:100%;border:1px solid #d9e1ec;border-radius:10px;padding:12px 13px;font:14px 'DM Sans',sans-serif;color:#17233b;outline:none}
+input:focus{border-color:#3478bd;box-shadow:0 0 0 3px #3478bd18}
+.form-actions{grid-column:1/-1;display:flex;gap:10px;margin-top:3px}
+button{border:0;border-radius:9px;background:#2467a8;color:white;padding:11px 18px;font:600 14px 'DM Sans',sans-serif;cursor:pointer}
+button:hover{filter:brightness(.95)}button.secondary{background:#eaf0f7;color:#34516f}button.danger{background:#fff0ef;color:#b43c35}
+button.small{padding:7px 10px;font-size:12px;margin-right:6px}
+.message{background:#eff7ff;color:#24558e;border-radius:9px;padding:11px 13px;font-size:13px;margin:18px 0 0}
+.empty{color:#728198;text-align:center;padding:28px 10px}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left}
+th{background:#f5f8fc;color:#63748d;font-size:11px;text-transform:uppercase;letter-spacing:.7px}
+th,td{padding:14px 12px;border-bottom:1px solid #edf0f5}td{color:#35445a}tbody tr:last-child td{border-bottom:0}.actions{white-space:nowrap}
+footer{text-align:center;color:#8997aa;font-size:12px;padding:8px}
+@media(max-width:650px){.page{padding:18px 12px}.hero{padding:28px 23px}.panel{padding:19px 15px}.student-form{grid-template-columns:1fr}.form-actions{grid-column:auto}.section-heading{align-items:flex-start}table{min-width:700px}}
